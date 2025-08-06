@@ -1,0 +1,683 @@
+[
+    {
+        "id": 1,
+        "processArea": "Software Requirements Analysis",
+        "workProduct": "Software Requirement Specification",
+        "workProductCharacteristics": "Identifies the software requirement with respect to Software structure considerations/constraints, Software standards, Software elements and their interaction, Functional and non-functional requirement like performance, resource usage, security, design, database, error handling, Safety requirement or Safety Related Requirement, Identifies the ASIL level for the safety/safety related requirement.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 2,
+        "processArea": "Software Requirements Analysis",
+        "workProduct": "Software Interface Requirement Specification",
+        "workProductCharacteristics": "This captures Software input/output interface details including Location, Criteria, Format, Timing, Inter-process communication mechanisms, Communication mechanism, Hardware-software interface specification.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 3,
+        "processArea": "Software Requirements Analysis",
+        "workProduct": "Software Requirement Analysis Report",
+        "workProductCharacteristics": "Software Requirement analysis report describes SW requirement being analysis, selection, decision and quality criteria, Analysis result including the assumption, dependency, potential risks involved, In case of Safety/safety related requirement the details of its respective safety goal is captured.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 4,
+        "processArea": "Software Requirements Analysis",
+        "workProduct": "Application Parameter",
+        "workProductCharacteristics": "Following characteristics of application parameter and calibrations needs to be addressed Name, Description, Value domain, Threshold values, Characteristic curves, Owner, Means of data application (e.g. flashing interfaces), Configuration settings.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 5,
+        "processArea": "Software Requirements Analysis",
+        "workProduct": "Software Requirement Verification Report",
+        "workProductCharacteristics": "This report covers verification checks to ensure Requirement is verifiable or can be assessed within agreed constraints, Completeness, understandability, testability, verifiability, feasibility, validity, consistency and adequacy of content, Requirements mapping and cohesion, Verification details like verifier, date, issues identified and closed.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 6,
+        "processArea": "Software Requirements Analysis",
+        "workProduct": "Requirement Traceability",
+        "workProductCharacteristics": "Bidirectional traceability is established between system requirements and software requirements, Bidirectional traceability is established between system architectural design and software requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 7,
+        "processArea": "Software Architectural Design",
+        "workProduct": "Software Architecture Design",
+        "workProductCharacteristics": "It details Overall software hierarchical structure, Operative system (schedule/task structure), Identification of the software elements, Relationship and interdependency, Origin of the software element (developed, supplied or reuse existing), Static aspects (External/Internal interface of the software component, Configuration Setting requirement, Data persistence, Data encapsulation, Mechanism to check for data corruption), Dynamic behaviour (Start-up, shutdown, software update, error handling and recovery), Software interface requirements, Software performance requirements, Design constraints/limitation (resource usage, code size limit), Security requirement.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 8,
+        "processArea": "Software Architectural Design",
+        "workProduct": "Software Safety Design Analysis Report (DFMEA/FTA)",
+        "workProductCharacteristics": "Characteristic/attributes of design elements whose failure could lead to a violation of a safety requirement, Relevant requirements of hardware design specification, Hardware-software interface specification, Timing constraints, External interfaces, Operating mode of vehicle/system/hardware, impacting the software, SW level ASIL decomposition, Reference to dependent or co-existing software requirement.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 9,
+        "processArea": "Software Architectural Design",
+        "workProduct": "Requirement Traceability",
+        "workProductCharacteristics": "Bidirectional traceability is established between software requirements and software architectural design, Bidirectional traceability of the Software Safety Design Analysis to software requirement, software architecture design and Safety Goal.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 10,
+        "processArea": "Software Architectural Design",
+        "workProduct": "Software Design Verification Report",
+        "workProductCharacteristics": "Demonstrate that a requirement can be verified within agreed constraints, Verification Checklist, Quantitative Parameter, Qualitative Parameter, Verification details like verifier, date, pass/fail, recommendation and conclusion of the verification.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 11,
+        "processArea": "Software Detailed Design and Unit Construction",
+        "workProduct": "Software Detailed Design",
+        "workProductCharacteristics": "Provides detailed design (prototype/flow chart/entity relationship/diagram, pseudo code, etc.), Format of input/output data, Specification of CPU, ROM, RAM, EEPROM and Flash needs, Interrupts with their priorities, Task/Schedule priorities and cycle time, Required data naming conventions, Format of required data structures, Defines the data fields and purpose of each required data elements, Specifications of the program structure, Reference to the safety-related/safety goal.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 12,
+        "processArea": "Software Detailed Design and Unit Construction",
+        "workProduct": "Software Unit",
+        "workProductCharacteristics": "Software unit developed to implement a software requirement that adheres to design and coding standards. In case of safety/safety related requirement adherence to specific safety specific design and coding standards defined needs to established.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 13,
+        "processArea": "Software Detailed Design and Unit Construction",
+        "workProduct": "Software Design Unit Verification Report",
+        "workProductCharacteristics": "Unit Verification Checklist, Verification details like verifier, date, pass/fail, recommendation and conclusion of the verification, Ensure adherence to Design and coding standards, Data definition standards, Parameter identification, Entity relationship, Database layout, File/Data Structure, Interface points checks, Ensure adherence of Safety/Safety related checks for units implementing Functional safety.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 14,
+        "processArea": "Software Detailed Design and Unit Construction",
+        "workProduct": "Traceability",
+        "workProductCharacteristics": "Bidirectional traceability established between software detail design and software architectural design, software detail design and software unit, software unit and the safety goal for functional safety requirement.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 15,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Software Unit Test Strategy",
+        "workProductCharacteristics": "Defines Test approach (automated, manual), Test coverage (branch/statement coverage, Boundary value, redundant code, out-of-range value, data types, data encapsulation, error handling), Regression strategy, Identifies safety/safety related test strategy, Safety lifecycle independently traceable but can be integrated into software lifecycle.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 16,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Software Unit Test Plan",
+        "workProductCharacteristics": "Identifies and defines unit test scope, coverage, features to be tested, features not tested, Estimation, Schedule, Resource management, Dependencies and assumptions, Test Environment/Setup Requirements, Test Items and Sequence, Identifies safety/safety related scope, test coverage, estimates, schedule, resources, dependencies and assumptions, Safety lifecycle independently traceable but integratable into software lifecycle.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 17,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Software Unit Test Specification",
+        "workProductCharacteristics": "Unit Test specification verifying test strategy as per test plan, captures Test identifier, Test condition (with data), Expected results, Exception handling, Reference to safety/safety related aspects and safety goal.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 18,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Software Unit Test Verification Report",
+        "workProductCharacteristics": "Verification of Software unit test plan, strategy and specification against Software detail design specification, report includes verifier, date, Verification method (walk-through/inspection/control flow/data flow/semantic analysis), Coding standard adherence, robustness, traceability to design.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 19,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Software Unit Test Results (Unit Verification)",
+        "workProductCharacteristics": "Record results of unit test specifications execution and results.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 20,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Software Unit Test Defect Tracker",
+        "workProductCharacteristics": "Records defect details like Date identified, Origin (Unit/Integration/Qualification), Description, Priority, Severity (Impact), Status, Change request Ref., Release reference, Closure date.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 21,
+        "processArea": "Software Unit Verification (SIL Testing)",
+        "workProduct": "Traceability",
+        "workProductCharacteristics": "Establish Traceability of Software Unit Test Strategy & Software detail design (Backward), Software Unit Test Specification (Forward), Establish traceability of Software Unit Test Specification to Software Unit Test Result.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 22,
+        "processArea": "Software Integration Test (MIL/ECU Integration Testing)",
+        "workProduct": "Software Integration Test Strategy",
+        "workProductCharacteristics": "Strategy covers Integration & Build Approach, Integration of SW units, Interfaces between SW units, Dynamic tests of SPI or IC communications, Back-to-back test comparisons, Resource Usage Test, Stress Test, Safety specific strategy, interference resistance, robustness, Performance test, Regression Test Strategy.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 23,
+        "processArea": "Software Integration Test (MIL/ECU Integration Testing)",
+        "workProduct": "Software Integration Test Plan",
+        "workProductCharacteristics": "Identifies Software integration test scope, coverage, features tested/not tested, Estimation, Schedule, Resource management, Dependencies and assumption, Test Environment/Setup Requirements, Test Items and Sequence, Item Pass/Fail Criteria, safety goal if applicable, Suspension Criteria and Resumption Requirements, Test Deliverables, Remaining test tasks, Regression Test Plan details.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 24,
+        "processArea": "Software Integration Test (MIL/ECU Integration Testing)",
+        "workProduct": "Software Integration Test Specification",
+        "workProductCharacteristics": "Specifies integration test conditions, expected results, input/output data, test conditions exclusive for software integration/regression test, stipulates if test is safety/safety related.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 25,
+        "processArea": "Software Integration Test (MIL/ECU Integration Testing)",
+        "workProduct": "Software Integration Test Verification Report",
+        "workProductCharacteristics": "Verification checklist capturing verifier, date, Verification of integration test plan, strategy and specification against software design specification for consistency, cohesion, coverage.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 26,
+        "processArea": "Software Integration Test (MIL/ECU Integration Testing)",
+        "workProduct": "Software Integration Test Results",
+        "workProductCharacteristics": "Summarizes test results executed as mentioned in test specification.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 27,
+        "processArea": "Software Integration Test (MIL/ECU Integration Testing)",
+        "workProduct": "Traceability",
+        "workProductCharacteristics": "Bidirectional traceability between software integration test strategy, software architectural design, software integration test specification, Software Integration Test Result, and safety goal for safety/safety related requirement.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 28,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Software Qualification Test Strategy",
+        "workProductCharacteristics": "Includes test approach to ensure consistency with software requirements, Regression test strategy in case of software requirement changes, Specific safety/safety-related strategy and its safety goals.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 29,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Software Qualification Test Plan",
+        "workProductCharacteristics": "Identifies and defines software test scope/objective, Test environment/setup, Features to be tested/not tested, Estimate, Schedule, Regression test plan, Safety/safety-related scope, coverage, estimates, schedule, resources, dependencies and assumptions, Safety lifecycle independently traceable but integratable into software lifecycle.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 30,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Software Qualification Test Specification",
+        "workProductCharacteristics": "Explains how to implement test cases per software test plan and strategy, identifies if part of regression test, captures Test conditions, Test data, Expected result, Exception handling, Establishes consistency with safety/safety-related goals as applicable.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 31,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Software Qualification Test Verification Report",
+        "workProductCharacteristics": "Verification of software test plan, strategy, and specification against software requirement specification.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 32,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Software Qualification Test Results",
+        "workProductCharacteristics": "Summarizes software test results executed as mentioned in software test specification.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 33,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Software Test Defect Tracker",
+        "workProductCharacteristics": "Records defect details including Date identified, Origin (Unit/Integration/Qualification), Description, Priority, Severity (Impact), Status, Change request Ref., Release reference, Closure date.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 34,
+        "processArea": "Software Qualification Test (HIL Testing)",
+        "workProduct": "Traceability",
+        "workProductCharacteristics": "Establishes bidirectional traceability between software requirement specification, Software test strategy, test specification, Software Test Result, and safety goals for safety/safety-related requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 35,
+        "processArea": "System Requirement Elicitation",
+        "workProduct": "Stakeholder Requirement Specification",
+        "workProductCharacteristics": "Defines the purpose, Identifies any issues/dependency/assumption, Identifies time schedule/constraints, required feature and functional characteristics, necessary performance considerations/constraints, interface considerations, human engineering, security, environmental, operational, maintenance, installation, support, design, safety/reliability, and quality expectations.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 36,
+        "processArea": "System Requirement Elicitation",
+        "workProduct": "Stakeholder Requirement Schedule",
+        "workProductCharacteristics": "A schedule to identify the over plan vs actuals for Stakeholder requirements schedule and Joint confirmation reviews schedule.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 37,
+        "processArea": "System Requirements Analysis",
+        "workProduct": "System Requirement Specification",
+        "workProductCharacteristics": "Identifies functions, capabilities, user/business/organizational/safety/security/interface/operations/maintenance/design constraints and qualification requirements. Describes system overview, operation capabilities, environmental capabilities, documentation, reliability, logistics, and security and diagnosis requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 38,
+        "processArea": "System Requirements Analysis",
+        "workProduct": "System Interface Requirement Specification",
+        "workProductCharacteristics": "Defines relationships between products/process/tasks, criteria/format for common items, timing dependencies. Describes physical and software interfaces, inter-process and bus communication mechanisms.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 39,
+        "processArea": "System Requirements Analysis",
+        "workProduct": "Technical Safety Requirement",
+        "workProductCharacteristics": "Specifies system properties (external interfaces, constraints, configuration), compliance with ECE, FMVSS, safety mechanisms, ASIL decomposition, and production/operation/maintenance requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 40,
+        "processArea": "System Requirements Analysis",
+        "workProduct": "System Requirement Verification Report",
+        "workProductCharacteristics": "Covers verification of verifiability, completeness, understandability, testability, feasibility, and traceability. Includes verifier, date, issues identified and closed.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 41,
+        "processArea": "System Requirements Analysis",
+        "workProduct": "Requirement Traceability",
+        "workProductCharacteristics": "Bidirectional traceability is established between stakeholder requirements and system requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 42,
+        "processArea": "System Architectural Design",
+        "workProduct": "System Architecture Design",
+        "workProductCharacteristics": "Overview of all system design, interrelationships between system elements and between system and software. Specifies memory, hardware/user/external interfaces, performance, security/data protection characteristics, system parameter settings, reusable components, operation modes dependency, and system dynamics.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 43,
+        "processArea": "System Architectural Design",
+        "workProduct": "Technical Safety Design Specification",
+        "workProductCharacteristics": "Specifies system properties (external interfaces, constraints, configuration), compliance with ECE/FMVS standards, safety dependencies, mechanisms (fault detection/control, transition to safe state), ASIL decomposition, and lifecycle management.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 44,
+        "processArea": "System Architectural Design",
+        "workProduct": "Requirement Traceability",
+        "workProductCharacteristics": "Bidirectional traceability between Technical Safety Design Specification, Technical Safety Requirement, Safety Concept/Goal, and between System Architecture Design and System Requirement Specification.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 45,
+        "processArea": "System Architectural Design",
+        "workProduct": "Technical Safety Design Verification Report",
+        "workProductCharacteristics": "Verification report confirming adherence to functional safety design requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 46,
+        "processArea": "System Architectural Design",
+        "workProduct": "System Architecture Design Verification Report",
+        "workProductCharacteristics": "Demonstrates requirements verification (quantitative/qualitative parameters), including verifier details, date, pass/fail status, and verification conclusions.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 47,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "System Integration Test Strategy",
+        "workProductCharacteristics": "Integration strategy, dynamic tests, back-to-back comparisons, resource/stress tests, environmental robustness, performance, safety strategy, and regression testing strategy.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 48,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "System Integration Test Plan",
+        "workProductCharacteristics": "Scope, coverage, features tested/not tested, estimation, schedule, resources, dependencies, environment/setup, sequence, safety goals, suspension/resumption criteria, test deliverables, regression details.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 49,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "System Integration Test Specification",
+        "workProductCharacteristics": "Integration test conditions, expected results, data inputs/outputs, specifies if conditions are exclusive to integration/regression or both, indicates safety/safety-related aspects.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 50,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "System Integration Test Verification Report",
+        "workProductCharacteristics": "Checklist verifying consistency, cohesion, and comprehensive coverage of test plans, strategies, and specifications against system design specifications.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 51,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "System Integration Test Results",
+        "workProductCharacteristics": "Summary of test executions as per the specifications.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 52,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "System Integration Test Defect Tracker",
+        "workProductCharacteristics": "Defect tracking details: date, origin, description, priority, severity, status, change/ref IDs, release reference, closure date.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 53,
+        "processArea": "System Integration Test (HIL Testing)",
+        "workProduct": "Traceability",
+        "workProductCharacteristics": "Establishes bidirectional traceability between test strategy, test specification, test results, and system architectural design. Includes safety goal traceability for safety-related requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 54,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "System Qualification Test Strategy",
+        "workProductCharacteristics": "Defines overall approach ensuring consistency and regression testing strategies, including safety/safety-related strategies.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 55,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "System Qualification Test Plan",
+        "workProductCharacteristics": "Defines system test scope, objectives, test environment/setup, tested/not-tested features, estimations, schedules, regression plans, safety coverage, and dependencies.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 56,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "System Qualification Test Specification",
+        "workProductCharacteristics": "Details on implementing test cases per test plan/strategy, captures conditions, data, expected outcomes, exception handling, and safety goals.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 57,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "System Qualification Test Verification Report",
+        "workProductCharacteristics": "Verification of test plan, strategy, specification against system requirements.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 58,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "System Qualification Test Results",
+        "workProductCharacteristics": "Summarizes system test results based on executed tests.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 59,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "System Test Defect Tracker",
+        "workProductCharacteristics": "Tracks defect details: date identified, origin, description, priority, severity, status, references, and closure dates.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 60,
+        "processArea": "System Qualification Test (HIL Testing)",
+        "workProduct": "Traceability",
+        "workProductCharacteristics": "Establishes bidirectional traceability between system requirements, test strategy, specification, results, and safety-related goals.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 61,
+        "processArea": "Project Management",
+        "workProduct": "Scope Document / Statement of Work",
+        "workProductCharacteristics": "This document covers: Project Scope, Customer requirements, Project Acceptance Criteria, Statement of work describing the requirements, dependencies, time frame, and milestones. If SW Functional Safety aspects are involved, includes Development Interface Agreement (DIA) detailing expected safety-related life cycle activities, deliverables, and confirmation reviews.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 62,
+        "processArea": "Project Management",
+        "workProduct": "Project Management Plan",
+        "workProductCharacteristics": "Defines: project-specific processes, customer/internal deliverables, project/product life cycle, assumptions, dependencies, acceptance criteria, roles and responsibilities, project governance (team structure, tools, joint processes), stakeholder/resource/training/communication/configuration/change/problem/release/quality management plans, tailoring & deviations, project assets (artefacts, standards, templates).",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 63,
+        "processArea": "Project Management",
+        "workProduct": "Safety Management Plan",
+        "workProductCharacteristics": "Covers: Safety team structure, roles & responsibilities, safety life cycle activities, dependencies, stakeholder management, internal/external deliverables, confirmation review plan, safety progress review. May be referenced in the Project Management Plan.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 64,
+        "processArea": "Project Management",
+        "workProduct": "Project Schedule",
+        "workProductCharacteristics": "Overall project plan detailing planned & actual schedule, milestones, and release dates.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 65,
+        "processArea": "Project Management",
+        "workProduct": "Issue Tracker / Action Tracker",
+        "workProductCharacteristics": "Captures: Issue, ownership, open/target/actual closure dates, priority, severity, status, and solution (action items).",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 66,
+        "processArea": "Project Management",
+        "workProduct": "Risk Management Plan",
+        "workProductCharacteristics": "Defines how to identify/prioritize project risks, categorize by risk response, propose mitigation plans, define thresholds for corrective action, analyze impact (severity/priority/probability), and review risk status periodically.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 67,
+        "processArea": "Project Management",
+        "workProduct": "Risk Tracker",
+        "workProductCharacteristics": "Details risks by date, identifier, description, priority, impact, probability, status, mitigation date/steps, corrective action (planned/status/date).",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 68,
+        "processArea": "Project Management",
+        "workProduct": "Project Status Review Report",
+        "workProductCharacteristics": "Provides detailed review of project status: schedule/deliverables, issue tracking, technical aspects, and risks. Involves the project execution team.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 69,
+        "processArea": "Project Management",
+        "workProduct": "Project Milestone Review Report",
+        "workProductCharacteristics": "Details Planned vs Actual for schedule, budget, quality goals, project issues, and risks. Involves all project stakeholders.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 70,
+        "processArea": "Project Management",
+        "workProduct": "Retrospection Report",
+        "workProductCharacteristics": "Periodic retrospection covering best practices, lessons learned, issues during execution, process improvements, and project metrics.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 71,
+        "processArea": "Quality Assurance",
+        "workProduct": "Quality Management Plan",
+        "workProductCharacteristics": "Identifies quality objectives and criteria for work products and process tasks. Defines activities (V&V, audits), standards/templates, quality measurements and benchmarks, quality record mechanisms, independence levels of QA, escalation mechanisms, and cooperation with customer/supplier QA.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 72,
+        "processArea": "Quality Assurance",
+        "workProduct": "Quality Audit Plan",
+        "workProductCharacteristics": "Comprises scope of audit and audit timelines.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 73,
+        "processArea": "Quality Assurance",
+        "workProduct": "Quality Audit Report",
+        "workProductCharacteristics": "Covers audit purpose, type, scope, results, data, corrective actions, improvement opportunities, and action items.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 74,
+        "processArea": "Configuration Management",
+        "workProduct": "Configuration Management Plan",
+        "workProductCharacteristics": "Defines strategy, configurable/non-configurable items, baseline criteria, repo structure, permissions, naming conventions, version control, branch strategy, status accounting, audits, backup/recovery, and release management.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 75,
+        "processArea": "Configuration Management",
+        "workProduct": "Configuration Audit Report",
+        "workProductCharacteristics": "Captures non-compliance on configuration management. Includes structure consistency, product storage, version and branch management, and archival process.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 76,
+        "processArea": "Problem Resolution Management",
+        "workProduct": "Problem Management Plan",
+        "workProductCharacteristics": "Defines identification, recording, classification, evaluation, correction, tracking, and distribution mechanisms for problem resolutions.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 77,
+        "processArea": "Problem Resolution Management",
+        "workProduct": "Problem Log",
+        "workProductCharacteristics": "Records problem details including: date, origin, description, priority, severity, status, corrective action, implementation/verification dates, release reference, emergency fix, and change request reference.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 78,
+        "processArea": "Problem Resolution Management",
+        "workProduct": "Problem Analysis And Evaluation Report",
+        "workProductCharacteristics": "Covers problem analysis, impact assessment, solution evaluation criteria, corrective actions, and workaround details (if any).",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 79,
+        "processArea": "Problem Resolution Management",
+        "workProduct": "Problem Analysis And Evaluation Verification Report",
+        "workProductCharacteristics": "Verifies correctness, accuracy, and completeness of the Problem Analysis And Evaluation Report with respect to the solution.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 80,
+        "processArea": "Change Management",
+        "workProduct": "Change Management Plan",
+        "workProductCharacteristics": "Defines change management activities including ID, recording, analysis, tracking, validation/verification, and approval/review procedures.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 81,
+        "processArea": "Change Management",
+        "workProduct": "Change Request",
+        "workProductCharacteristics": "Includes: request ID, description, category, status, priority, impacted work product, identification date, implementation date, and planned release version.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 82,
+        "processArea": "Change Management",
+        "workProduct": "Impact Analysis Report",
+        "workProductCharacteristics": "Describes affected areas/work products, impacts on variants, operations, modes, interfaces, and functional safety. Lists work products needing updates.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 83,
+        "processArea": "Product Release",
+        "workProduct": "Release Management Plan",
+        "workProductCharacteristics": "Identifies functionalities and associated elements per release. Maps customer requests and requirements to product releases.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 84,
+        "processArea": "Product Release",
+        "workProduct": "Release Notes/Documentation",
+        "workProductCharacteristics": "Describes new/changed features, removed items, system requirements, conversion instructions, versioning, known issues, diagnostics, and support info.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    },
+    {
+        "id": 85,
+        "processArea": "Product Release",
+        "workProduct": "Release Audit Report",
+        "workProductCharacteristics": "Captures final inspection audit details of release baseline and related deliverables.",
+        "placeholderSupplier": "Enter Supplier Work Product...",
+        "placeholderGaps": "Gaps"
+    }
+]
+  

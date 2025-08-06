@@ -1,0 +1,636 @@
+<html class="">
+              
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+      window.FontAwesomeConfig = {
+          autoReplaceSvg: 'nest', // Options: 'nest', 'remove', 'replace'
+      };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    
+<style>
+  * {
+    font-family: "Inter", sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+  }
+</style>
+
+    
+<style>
+  .highlighted-section {
+    outline: 2px solid #3F20FB;
+    background-color: rgba(63, 32, 251, 0.1);
+  }
+
+  .edit-button {
+    position: absolute;
+    z-index: 1000;
+  }
+</style>
+
+    
+<style>
+   :root {
+          /* Base colors */
+          --color-base: #ffffff;
+          --color-base-50: #f9fafb;
+          --color-base-100: #f3f4f6;
+          --color-base-200: #e5e7eb;
+          --color-base-300: #d1d5db;
+          --color-base-400: #9ca3af;
+          --color-base-500: #6b7280;
+          --color-base-600: #4b5563;  
+          --color-base-700: #374151;
+          --color-base-800: #1f2937;  
+          --color-base-900: #111827;
+          --color-base-content: #1f2937;
+
+          /* Primary colors */
+          --color-primary: #3b82f6;
+          --color-primary-50: #eff6ff;
+          --color-primary-100: #dbeafe;
+          --color-primary-200: #bfdbfe;
+          --color-primary-300: #93c5fd;
+          --color-primary-400: #60a5fa;
+          --color-primary-500: #3b82f6;
+          --color-primary-600: #2563eb;
+          --color-primary-700: #1d4ed8;
+          --color-primary-800: #1e40af;
+          --color-primary-900: #1e3a8a;
+          --color-primary-focus: #2563eb;
+          --color-primary-content: #ffffff;
+
+          /* Secondary colors */
+          --color-secondary: #8b5cf6;
+          --color-secondary-50: #f5f3ff;
+          --color-secondary-100: #ede9fe;
+          --color-secondary-200: #ddd6fe;
+          --color-secondary-300: #c4b5fd;
+          --color-secondary-400: #a78bfa;
+          --color-secondary-500: #8b5cf6;
+          --color-secondary-600: #7c3aed;
+          --color-secondary-700: #6d28d9;
+          --color-secondary-800: #5b21b6;
+          --color-secondary-900: #4c1d95;
+          --color-secondary-focus: #7c3aed;
+          --color-secondary-content: #ffffff;
+
+          /* Accent colors */
+          --color-accent: #f472b6;
+          --color-accent-50: #fdf2f8;
+          --color-accent-100: #fce7f3;
+          --color-accent-200: #fbcfe8;
+          --color-accent-300: #f9a8d4;
+          --color-accent-400: #f472b6;
+          --color-accent-500: #ec4899;
+          --color-accent-600: #db2777;
+          --color-accent-700: #be185d;
+          --color-accent-800: #9d174d;
+          --color-accent-900: #831843;
+          --color-accent-focus: #db2777;
+          --color-accent-content: #ffffff;
+
+          /* Neutral colors */
+          --color-neutral: #6b7280;
+          --color-neutral-50: #f9fafb;
+          --color-neutral-100: #f3f4f6;
+          --color-neutral-200: #e5e7eb;
+          --color-neutral-300: #d1d5db;
+          --color-neutral-400: #9ca3af;
+          --color-neutral-500: #6b7280;
+          --color-neutral-600: #4b5563;
+          --color-neutral-700: #374151;
+          --color-neutral-800: #1f2937;
+          --color-neutral-900: #111827;
+          --color-neutral-focus: #4b5563;
+          --color-neutral-content: #ffffff;
+
+          /* Info colors */
+          --color-info: #3b82f6;
+          --color-info-50: #eff6ff;
+          --color-info-100: #dbeafe;
+          --color-info-200: #bfdbfe;
+          --color-info-300: #93c5fd;
+          --color-info-400: #60a5fa;
+          --color-info-500: #3b82f6;
+          --color-info-600: #2563eb;
+          --color-info-700: #1d4ed8;
+          --color-info-800: #1e40af;
+          --color-info-900: #1e3a8a;
+          --color-info-focus: #2563eb;
+          --color-info-content: #ffffff;
+
+          /* Success colors */
+          --color-success: #10b981;
+          --color-success-50: #ecfdf5;
+          --color-success-100: #d1fae5;
+          --color-success-200: #a7f3d0;
+          --color-success-300: #6ee7b7;
+          --color-success-400: #34d399;
+          --color-success-500: #10b981;
+          --color-success-600: #059669;
+          --color-success-700: #047857;
+          --color-success-800: #065f46;
+          --color-success-900: #064e3b;
+          --color-success-focus: #059669;
+          --color-success-content: #ffffff;
+
+          /* Warning colors */
+          --color-warning: #f59e0b;
+          --color-warning-50: #fffbeb;
+          --color-warning-100: #fef3c7;
+          --color-warning-200: #fde68a;
+          --color-warning-300: #fcd34d;
+          --color-warning-400: #fbbf24;
+          --color-warning-500: #f59e0b;
+          --color-warning-600: #d97706;
+          --color-warning-700: #b45309;
+          --color-warning-800: #92400e;
+          --color-warning-900: #78350f;
+          --color-warning-focus: #d97706;
+          --color-warning-content: #ffffff;
+
+          /* Error colors */
+          --color-error: #ef4444;
+          --color-error-50: #fef2f2;
+          --color-error-100: #fee2e2;
+          --color-error-200: #fecaca;
+          --color-error-300: #fca5a5;
+          --color-error-400: #f87171;
+          --color-error-500: #ef4444;
+          --color-error-600: #dc2626;
+          --color-error-700: #b91c1c;
+          --color-error-800: #991b1b;
+          --color-error-900: #7f1d1d;
+          --color-error-focus: #dc2626;
+          --color-error-content: #ffffff;
+        }
+</style>
+
+    
+<style>
+/* Dark theme */
+        .dark {
+          /* Base colors */
+          --color-base: #1f2937;
+          --color-base-50: #111827;
+          --color-base-100: #1f2937;
+          --color-base-200: #374151;
+          --color-base-300: #4b5563;
+          --color-base-400: #6b7280;
+          --color-base-500: #9ca3af;
+          --color-base-600: #d1d5db;
+          --color-base-700: #e5e7eb;
+          --color-base-800: #f3f4f6;
+          --color-base-900: #f9fafb;
+          --color-base-content: #f9fafb;
+
+          /* Primary colors */
+          --color-primary: #60a5fa;
+          --color-primary-50: #1e3a8a;
+          --color-primary-100: #1e40af;
+          --color-primary-200: #1d4ed8;
+          --color-primary-300: #2563eb;
+          --color-primary-400: #3b82f6;
+          --color-primary-500: #60a5fa;
+          --color-primary-600: #93c5fd;
+          --color-primary-700: #bfdbfe;
+          --color-primary-800: #dbeafe;
+          --color-primary-900: #eff6ff;
+          --color-primary-focus: #3b82f6;
+          --color-primary-content: #1f2937;
+
+          /* Secondary colors */
+          --color-secondary: #a78bfa;
+          --color-secondary-50: #4c1d95;
+          --color-secondary-100: #5b21b6;
+          --color-secondary-200: #6d28d9;
+          --color-secondary-300: #7c3aed;
+          --color-secondary-400: #8b5cf6;
+          --color-secondary-500: #a78bfa;
+          --color-secondary-600: #c4b5fd;
+          --color-secondary-700: #ddd6fe;
+          --color-secondary-800: #ede9fe;
+          --color-secondary-900: #f5f3ff;
+          --color-secondary-focus: #8b5cf6;
+          --color-secondary-content: #1f2937;
+
+          /* Accent colors */
+          --color-accent: #f472b6;
+          --color-accent-50: #831843;
+          --color-accent-100: #9d174d;
+          --color-accent-200: #be185d;
+          --color-accent-300: #db2777;
+          --color-accent-400: #ec4899;
+          --color-accent-500: #f472b6;
+          --color-accent-600: #f9a8d4;
+          --color-accent-700: #fbcfe8;
+          --color-accent-800: #fce7f3;
+          --color-accent-900: #fdf2f8;
+          --color-accent-focus: #ec4899;
+          --color-accent-content: #1f2937;
+
+          /* Neutral colors remain the same as light theme */
+
+          /* Info colors */
+          --color-info: #60a5fa;
+          --color-info-50: #1e3a8a;
+          --color-info-100: #1e40af;
+          --color-info-200: #1d4ed8;
+          --color-info-300: #2563eb;
+          --color-info-400: #3b82f6;
+          --color-info-500: #60a5fa;
+          --color-info-600: #93c5fd;
+          --color-info-700: #bfdbfe;
+          --color-info-800: #dbeafe;
+          --color-info-900: #eff6ff;
+          --color-info-focus: #3b82f6;
+          --color-info-content: #1f2937;
+
+          /* Success colors */
+          --color-success: #34d399;
+          --color-success-50: #064e3b;
+          --color-success-100: #065f46;
+          --color-success-200: #047857;
+          --color-success-300: #059669;
+          --color-success-400: #10b981;
+          --color-success-500: #34d399;
+          --color-success-600: #6ee7b7;
+          --color-success-700: #a7f3d0;
+          --color-success-800: #d1fae5;
+          --color-success-900: #ecfdf5;
+          --color-success-focus: #10b981;
+          --color-success-content: #1f2937;
+
+          /* Warning colors */
+          --color-warning: #fbbf24;
+          --color-warning-50: #78350f;
+          --color-warning-100: #92400e;
+          --color-warning-200: #b45309;
+          --color-warning-300: #d97706;
+          --color-warning-400: #f59e0b;
+          --color-warning-500: #fbbf24;
+          --color-warning-600: #fcd34d;
+          --color-warning-700: #fde68a;
+          --color-warning-800: #fef3c7;
+          --color-warning-900: #fffbeb;
+          --color-warning-focus: #f59e0b;
+          --color-warning-content: #1f2937;
+
+          /* Error colors */
+          --color-error: #f87171;
+          --color-error-50: #7f1d1d;
+          --color-error-100: #991b1b;
+          --color-error-200: #b91c1c;
+          --color-error-300: #dc2626;
+          --color-error-400: #ef4444;
+          --color-error-500: #f87171;
+          --color-error-600: #fca5a5;
+          --color-error-700: #fecaca;
+          --color-error-800: #fee2e2;
+          --color-error-900: #fef2f2;
+          --color-error-focus: #ef4444;
+          --color-error-content: #1f2937;
+        }
+</style>
+<style>
+  .tick-btn,
+button {
+  cursor: pointer;
+}
+
+  /* Modal overlay styles */
+  #modalOverlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+    }
+    /* Optional styling for finished car animation */
+    .finished {
+      animation: wiggle 0.5s infinite;
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(5px); }
+    }
+  .modal-container {
+    background: #fff;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    width: 600px;
+    max-width: 90%;
+    position: absolute;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    cursor: default;
+  }
+  .modal-header {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    cursor: move;
+  }
+  .modal-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #999;
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    cursor: pointer;
+  }
+
+  /* Default sizes for textareas */
+  textarea.focus-box {
+    min-height: 6rem;
+  }
+
+  /* Gaps & Action Planned boxes (editable) */
+  #gaps-1, #action-planned-1,
+  #gaps-2, #action-planned-2,
+  #gaps-3, #action-planned-3 {
+    min-height: 8rem;
+    transition: border-color 0.5s ease;
+  }
+
+  /* Read-only preview for WP Characteristics */
+  #wp-char-preview-1,
+  #wp-char-preview-2,
+  #wp-char-preview-3 {
+    height: 3.5rem;
+    overflow: hidden;
+    resize: none;
+    cursor: pointer;
+    background-color: #f1f5f9;
+    color: #475569;
+  }
+
+  /* Fade-in animation for generated text (5s) */
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  .fade-in {
+    animation: fadeIn 5s forwards;
+  }
+
+  /* Border drawing animation for supplier fields */
+  @keyframes drawBorderGreen {
+    0% { border: 2px solid transparent; }
+    100% { border: 2px solid #34d399; }
+  }
+  .border-anim-green {
+    animation: drawBorderGreen 5s forwards;
+  }
+  @keyframes drawBorderRed {
+    0% { border: 2px solid transparent; }
+    100% { border: 2px solid #f87171; }
+  }
+  .border-anim-red {
+    animation: drawBorderRed 5s forwards;
+  }
+
+  /* Hide pages except the current one */
+  .hidden {
+    display: none;
+  }
+
+  /* Dashboard styling */
+  #dashboard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  #dashboard h2 {
+    font-size: 1.125rem; /* text-lg */
+    font-weight: 600;
+    color: #1e293b; /* slate-800 */
+    margin-bottom: 1rem;
+  }
+  /* Count-up styles */
+  #dashboard-total-gaps {
+    font-size: 1.75rem; /* text-2xl */
+    font-weight: 700;
+    color: #1d4ed8; /* blue-700 */
+    transition: color 0.3s ease-in-out;
+  }
+  #dashboard-total-gaps.animate-pop {
+    animation: popZoom 0.8s ease;
+  }
+  @keyframes popZoom {
+    0% { transform: scale(1); }
+    30% { transform: scale(1.2); color: #1e3a8a; }
+    60% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+  }
+
+  /* Keep table columns aligned! */
+  .table-fixed {
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  /* FINISH RACE ANIMATIONS */
+
+  /* The finishing 'pop' or wave animation for the car or the flag */
+  @keyframes raceFinish {
+    0% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.2) rotate(15deg); }
+    100% { transform: scale(1) rotate(0deg); }
+  }
+  .finished {
+    animation: raceFinish 1s infinite alternate;
+  }
+  .notification {
+        position: fixed;
+        top: 1rem;
+        right: 1rem;
+        background: #dc2626; /* red-600 */
+        color: #fff;
+        padding: 1rem 1.5rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 1200;
+        opacity: 1;
+        transition: opacity 0.5s ease;
+      }
+      .notification.success { background: #16a34a; }
+      .notification.warning { background: #d97706; } /* amber-600 */
+      .notification.fade-out { opacity: 0; }
+      /* Tick Icon Button styling (with smooth color transition) */
+      .tick-btn {
+        transition: color 0.5s ease;
+        font-size: 1.25rem;
+      }
+</style>
+</head>
+<body class="h-full text-base-content">
+  <div id="k-smart-assessment" class="bg-gradient-to-br from-slate-50 to-blue-50 p-6">
+    <!-- Header Section -->
+    <header id="header" class="bg-white rounded-xl shadow-sm p-4 mb-8 border border-slate-100">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center">
+            <i class="fa-regular fa-user text-white text-sm"></i>
+          </div>
+          <div>
+            <p class="text-lg font-medium text-slate-800">Hello, Ramkumar</p>
+            <p class="text-sm text-slate-500">K‑Smart Assessment Portal</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button class="p-2 hover:bg-slate-50 rounded-lg transition-colors">
+            <i class="fa-regular fa-bell text-slate-600"></i>
+          </button>
+          <button class="p-2 hover:bg-slate-50 rounded-lg transition-colors">
+            <i class="fa-regular fa-gear text-slate-600"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+  
+    <!-- Progress Section -->
+    <section id="progress-tracker" class="bg-white rounded-xl shadow-sm p-6 mb-8 border border-slate-100">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-lg font-medium text-slate-800">Assessment Progress</h2>
+        <span id="progress-label" class="text-blue-600 font-medium">Saved 0 of 0 Questions</span>
+      </div>
+      <div class="relative h-20 bg-slate-100 rounded-xl overflow-hidden">
+        <div class="absolute bottom-0 left-0 w-full h-12 bg-gradient-to-t from-slate-200/50"></div>
+        <div class="absolute bottom-2 transition-all duration-1000" id="carIcon">
+          <i class="fa-solid fa-car-side text-3xl text-blue-600 transform -scale-x-100"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 bg-blue-600" id="carTrack" style="height: 1px; width: 100%;"></div>
+        <div class="absolute bottom-0 left-0 w-full border-b-2 border-dashed border-slate-300"></div>
+        <div id="raceFlag" style="position:absolute; bottom:5px; right:5px; display:none;">
+          <i class="fa-solid fa-flag-checkered text-3xl text-red-600"></i>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Assessment Details -->
+    <section id="assessment-details" class="bg-white rounded-xl shadow-sm p-6 mb-8 border border-slate-100">
+      <h2 class="text-lg font-medium text-slate-800 mb-6">Assessment Details</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="space-y-2">
+          <label class="text-sm font-medium text-slate-600">Assessee Name</label>
+          <input type="text" value="Tech Solutions Inc." class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg" />
+        </div>
+        <div class="space-y-2">
+          <label class="text-sm font-medium text-slate-600">Program Name</label>
+          <input type="text" value="ASPICE Certification 2025" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg" />
+        </div>
+        <div class="space-y-2">
+          <label class="text-sm font-medium text-slate-600">Status</label>
+          <div class="flex items-center gap-2 px-4 py-2.5 bg-green-50 border border-green-100 rounded-lg">
+            <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+            <span class="text-green-700 font-medium">Approved</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Dashboard -->
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div class="flex items-center gap-3 mb-4">
+        <span class="font-semibold text-slate-600">Total Gaps:</span>
+        <span id="dashboard-total-gaps" class="text-2xl font-extrabold text-blue-700">0</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="min-w-full border border-gray-300">
+          <thead class="border border-gray-300">
+            <tr class="bg-slate-50">
+              <th class="px-4 py-3 border text-left text-sm font-medium text-slate-600">Work Product</th>
+              <th class="px-4 py-3 border text-left text-sm font-medium text-slate-600">Number of Gaps</th>
+              <th class="px-4 py-3 border text-left text-sm font-medium text-slate-600">Implementation Level</th>
+            </tr>
+          </thead>
+          <tbody id="dashboard-details">
+            <tr>
+              <td colspan="3" class="px-4 py-3 border text-sm italic text-slate-400">No data yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  
+    <div class="mb-4 max-w-sm">
+      <label for="processDropdown" class="block text-sm font-medium text-slate-600 mb-1">
+        Select Process Area:
+      </label>
+      <select
+        id="processDropdown"
+        class="w-full max-w-xs px-3 py-1.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+      >
+        <option value="">-- Select Process Area --</option>
+      </select>
+    </div>
+  
+    <!-- Dynamic Pages Container (All work products for the selected process appear on one page) -->
+    <div id="page-dynamic"></div>
+  
+    <!-- Footer Navigation for Dynamic Pages -->
+    <div id="footer-nav" class="flex flex-col md:flex-row justify-between items-center gap-4"></div>
+  
+    <!-- Pro Tip Section -->
+    <section id="pro-tip" class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-xl p-6 mb-8">
+      <div class="flex items-start gap-4">
+        <i class="fa-regular fa-lightbulb text-2xl animate-bounce text-yellow-300"></i>
+        <div>
+          <h3 class="text-white font-medium mb-1">Pro Tip</h3>
+          <p class="text-blue-100">
+            Did you know that 60% of our assessments are powered by an AI engine? This helps in faster and more accurate evaluations.
+          </p>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Static Footer Navigation -->
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+      <div>
+        <button class="group flex items-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-all">
+          <i class="fa-solid fa-arrow-left group-hover:-translate-x-1 transition-transform"></i>
+          <span>Back</span>
+        </button>
+      </div>
+      <div id="footer-nav-static" class="flex items-center gap-2">
+        <!-- Add any static footer buttons if needed -->
+      </div>
+      <p class="text-slate-500 text-sm">© 2025 K‑Smart. All rights reserved.</p>
+    </div>
+  </div>
+  
+  <!-- Modal for Larger Preview -->
+  <div id="modalOverlay" class="modal-overlay flex hidden fixed inset-0 items-center justify-center">
+    <div id="modalContainer" class="modal-container bg-white p-4 rounded shadow-lg relative">
+      <button id="modalClose" class="modal-close text-xl absolute top-1 right-2">&times;</button>
+      <div id="modalHeader" class="modal-header font-bold mb-2">View Content</div>
+      <textarea id="modalTextarea" class="w-full p-2.5 border border-gray-300 rounded" rows="10"></textarea>
+    </div>
+  </div>
+  
+  <!-- Toast Container (for notifications) -->
+  <div id="toast-container" class="fixed top-0 right-0 z-50 p-4"></div>
+  <script src="/static/app.js"></script>
+  </body>
+  </html>

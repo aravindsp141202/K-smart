@@ -1,0 +1,93 @@
+# Virtual Environment
+/venv
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Test Code - Exclude all test files and configurations
+tests/
+test_*.py
+*_test.py
+pytest.ini
+.coveragerc
+conftest.py
+run_tests.py
+run_tests.ps1
+run_tests.bat
+test_summary.py
+requirements-test.txt
+
+# Keep Test Reports - These will be pushed to GitHub
+# reports/ (commented out to keep reports)
+# junit.xml (commented out to keep reports)
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables (if you have any)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# API Keys (just in case)
+*.key
+secrets.json
